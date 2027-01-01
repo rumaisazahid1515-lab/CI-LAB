@@ -1,0 +1,4 @@
+Profile Photo Preview
+
+Users can preview their selected profile photo
+before saving it.
