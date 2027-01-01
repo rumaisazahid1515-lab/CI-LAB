@@ -1,0 +1,4 @@
+Profile Photo Feature
+
+Users can upload their profile photos.
+Users can update their existing profile photos.
