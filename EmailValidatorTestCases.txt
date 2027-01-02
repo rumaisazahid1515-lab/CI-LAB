@@ -1,0 +1,21 @@
+EMAIL VALIDATION TEST CASES
+
+Test 1:
+Input: user@gmail.com
+Expected: Valid
+
+Test 2:
+Input: student123@yahoo.com
+Expected: Valid
+
+Test 3:
+Input: invalid-email
+Expected: Invalid
+
+Test 4:
+Input: empty value
+Expected: Invalid
+
+Test 5:
+Input: user.name@gmail.com
+Expected: Valid
