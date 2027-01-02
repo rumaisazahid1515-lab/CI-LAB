@@ -9,9 +9,8 @@ public class SubscriptionTest {
 
         Subscription subscription = new Subscription();
 
-        // Intentionally incorrect expected result
         assertEquals(
-            "Invalid Plan",
+            "Plan selected: Basic",
             subscription.choosePlan("Basic")
         );
     }
